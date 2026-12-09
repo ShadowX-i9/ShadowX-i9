@@ -57,17 +57,17 @@
 
 
 ## 📊 GitHub Stats
- 
+
 <div align="center">
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=ShadowX-i9&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&cache_seconds=86400" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ShadowX-i9&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&cache_seconds=86400" alt="Top languages" />
-  <br/>
   <img src="https://streak-stats.demolab.com/?user=ShadowX-i9&theme=radical&hide_border=true&background=0d1117" alt="GitHub streak" />
+  <br/>
+  <img src="./profile-summary-card-output/radical/3-stats.svg" alt="GitHub stats" width="49%"/>
+  <img src="./profile-summary-card-output/radical/2-most-commit-language.svg" alt="Most used languages" width="49%"/>
+  <img src="./profile-summary-card-output/radical/1-repos-per-language.svg" alt="Repos per language" width="49%"/>
+  <img src="./profile-summary-card-output/radical/4-productive-time.svg" alt="Productive time" width="49%"/>
 </div>
- 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShadowX-i9&theme=react-dark&hide_border=true&bg_color=0d1117&color=ef4444&line=b91c1c&point=ffffff" alt="Contribution graph" width="100%" />
-</div>
+
+<img src="./assets/divider.svg" width="100%"/>
 
 ## 🐍 Contribution Snake
 
