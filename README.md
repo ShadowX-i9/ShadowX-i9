@@ -68,8 +68,6 @@
 <img src="./assets/divider.svg" width="100%"/>
 
 
-🎌 ANIME CORNER 
-
 ## 🎌 Anime Corner
 
 <div align="center">
