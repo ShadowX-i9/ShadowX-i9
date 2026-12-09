@@ -26,32 +26,9 @@
 <img src="./assets/divider.svg" width="100%"/>
 
 ## 💻 Tech Stack
- 
+
 <div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,css,html,js,java,kotlin,py,php,ruby,powershell,latex,react,nextjs,nodejs,express,vue,angular,tailwind,bootstrap,jquery,threejs,django,flask,laravel,dotnet,flutter&perline=9&theme=dark" alt="Languages and frameworks" />
-  </a>
-  <br/>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,git,github,nginx,apache,jenkins,maven,vercel,netlify,firebase,supabase,appwrite,mongodb,mysql,sqlite,dynamodb,grafana,postman,playwright,cypress,raspberrypi,unity,notion&perline=9&theme=dark" alt="Cloud, DevOps and databases" />
-  </a>
-  <br/>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=numpy,pandas,pytorch,tensorflow,ai,ps,xd,id,ae,au,pr,lr,figma,blender&perline=9&theme=dark" alt="Data, AI and design" />
-  </a>
-  <br/>
-  <!-- Extra tools that skillicons doesn't have -->
-  <img src="https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" />
-  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" />
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-FFFFFF?style=for-the-badge&logo=matplotlib&logoColor=black" />
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
-  <img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white" />
+  <img src="./assets/tech-stack.svg" alt="Tech Stack" width="100%"/>
 </div>
 
 <img src="./assets/divider.svg" width="100%"/>
