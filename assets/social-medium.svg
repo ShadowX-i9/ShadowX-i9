@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 58" width="210" height="58"><style>
+.b{animation:bd 2.4s ease-in-out infinite}@keyframes bd{0%,100%{stroke-opacity:.4}50%{stroke-opacity:1}}
+.ic{animation:bob 2.4s ease-in-out infinite;transform-origin:34px 29px}@keyframes bob{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+.t{font:700 15px 'Segoe UI',Arial,sans-serif;fill:#fff}.s{font:11px 'Courier New',monospace;fill:#9ca3af}
+.sh{animation:sh 3.5s linear infinite}@keyframes sh{0%{transform:translateX(-80px)}100%{transform:translateX(260px)}}
+</style><defs><clipPath id="c"><rect x="2" y="2" width="206" height="54" rx="14"/></clipPath><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect x="2" y="2" width="206" height="54" rx="14" fill="#0d1117" stroke="#e5e7eb" stroke-width="2" class="b"/>
+<g clip-path="url(#c)"><rect class="sh" x="0" y="0" width="60" height="58" fill="url(#g)"/></g>
+<g class="ic"><path transform="translate(18,14) scale(1.3)" fill="#fff" d="M4.21 0A4.201 4.201 0 0 0 0 4.21v15.58A4.201 4.201 0 0 0 4.21 24h15.58A4.201 4.201 0 0 0 24 19.79v-1.093c-.137.013-.278.02-.422.02-2.577 0-4.027-2.146-4.09-4.832a7.592 7.592 0 0 1 .022-.708c.093-1.186.475-2.241 1.105-3.022a3.885 3.885 0 0 1 1.395-1.1c.468-.237 1.127-.367 1.664-.367h.023c.101 0 .202.004.303.01V4.211A4.201 4.201 0 0 0 19.79 0Zm.198 5.583h4.165l3.588 8.435 3.59-8.435h3.864v.146l-.019.004c-.705.16-1.063.397-1.063 1.254h-.003l.003 10.274c.06.676.424.885 1.063 1.03l.02.004v.145h-4.923v-.145l.019-.005c.639-.144.994-.353 1.054-1.03V7.267l-4.745 11.15h-.261L6.15 7.569v9.445c0 .857.358 1.094 1.063 1.253l.02.004v.147H4.405v-.147l.019-.004c.705-.16 1.065-.397 1.065-1.253V6.987c0-.857-.358-1.094-1.064-1.254l-.018-.004zm19.25 3.668c-1.086.023-1.733 1.323-1.813 3.124H24V9.298a1.378 1.378 0 0 0-.342-.047Zm-1.862 3.632c-.1 1.756.86 3.239 2.204 3.634v-3.634z"/></g>
+<text x="66" y="26" class="t">Medium</text><text x="66" y="43" class="s">@imranmaniyar672</text></svg>

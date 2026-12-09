@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 58" width="210" height="58"><style>
+.b{animation:bd 2.4s ease-in-out infinite}@keyframes bd{0%,100%{stroke-opacity:.4}50%{stroke-opacity:1}}
+.ic{animation:bob 2.4s ease-in-out infinite;transform-origin:34px 29px}@keyframes bob{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+.t{font:700 15px 'Segoe UI',Arial,sans-serif;fill:#fff}.s{font:11px 'Courier New',monospace;fill:#9ca3af}
+.sh{animation:sh 3.5s linear infinite}@keyframes sh{0%{transform:translateX(-80px)}100%{transform:translateX(260px)}}
+</style><defs><clipPath id="c"><rect x="2" y="2" width="206" height="54" rx="14"/></clipPath><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect x="2" y="2" width="206" height="54" rx="14" fill="#0d1117" stroke="#0A66C2" stroke-width="2" class="b"/>
+<g clip-path="url(#c)"><rect class="sh" x="0" y="0" width="60" height="58" fill="url(#g)"/></g>
+<g class="ic"><g transform="translate(18,13) scale(1.4)"><rect x="2" y="2" width="20" height="20" rx="3" fill="#0A66C2"/><text x="12" y="17" font-size="12" font-weight="800" text-anchor="middle" fill="#fff" font-family="Arial">in</text></g></g>
+<text x="66" y="26" class="t">LinkedIn</text><text x="66" y="43" class="s">imran-maniyar</text></svg>
