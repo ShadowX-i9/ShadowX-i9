@@ -27,8 +27,10 @@
 
 ## 💻 Tech Stack
 
+## 💻 Tech Stack
+
 <div align="center">
-  <img src="./assets/tech-stack.svg" alt="Tech Stack" width="100%"/>
+  <img src="https://raw.githubusercontent.com/ShadowX-i9/ShadowX-i9/main/assets/tech-stack.svg" alt="Tech Stack" width="100%"/>
 </div>
 
 <img src="./assets/divider.svg" width="100%"/>
